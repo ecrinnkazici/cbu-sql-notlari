@@ -1,1 +1,1 @@
-# cbu-sql-notlari
+sql notları bulunmaktadır.
